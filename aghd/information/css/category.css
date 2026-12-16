@@ -1,0 +1,59 @@
+@charset "utf-8"; /*CSSDocument*/
+
+
+
+/*LocalMenu
+******************************************/
+#lmn01 a { background-image:url(/aghd/information/img/lmn01.jpg); }
+#lmn02 a { background-image:url(/aghd/information/img/lmn02.jpg); }
+#lmn03 a { background-image:url(/aghd/information/img/lmn03.jpg); }
+
+
+
+/*Layout
+******************************************/
+#page h1#ttl-idx { background-image:url(/aghd/information/img/idx_title.gif); }
+#page h1#ttl-02 { background-image:url(/aghd/information/img/02_title.gif); }
+#page h1#ttl-03 { background-image:url(/aghd/information/img/03_title.gif); }
+
+#next-category a {
+	width:247px;
+	background-image:url(/aghd/problem/img/btn_nextcategory.jpg);
+}
+
+dl.definition-dot { margin-top:0; }
+
+
+.note {
+  display: block;
+  margin: ;
+  padding-left: 1.5em;
+  text-indent: -1.5em;
+}
+
+.sup {
+  font-size: 50%;
+  vertical-align: top;
+  position: relative;
+  top: 0.8em;
+}
+
+.cl01{
+  color: #bb8800;
+}
+h3 span{
+  color: #333;
+  margin-left: 10px;
+  font-weight: normal;
+}
+
+.list-style01{
+  margin-top: 5px;
+}
+.list-style01 li{
+  background: url(../img/list_01.png) no-repeat 0 5px;
+  padding-left: 12px;
+  font-size: 12px;
+  line-height: 20px;
+  color: #333;
+}

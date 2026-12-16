@@ -1,0 +1,24 @@
+@charset "utf-8"; /*CSSDocument*/
+
+
+
+/*LocalMenu
+******************************************/
+#lmn01 a { background-image:url(/aghd/about_gh/img/lmn01.jpg); }
+#lmn02 a { background-image:url(/aghd/about_gh/img/lmn02.jpg); }
+#lmn03 a { background-image:url(/aghd/about_gh/img/lmn03.jpg); }
+#lmn04 a { background-image:url(/aghd/about_gh/img/lmn04.jpg); }
+
+
+
+/*Layout
+******************************************/
+#page h1#ttl-idx { background-image:url(/aghd/about_gh/img/idx_title.gif); }
+#page h1#ttl-02 { background-image:url(/aghd/about_gh/img/02_title.gif); }
+#page h1#ttl-03 { background-image:url(/aghd/about_gh/img/03_title.gif); }
+#page h1#ttl-04 { background-image:url(/aghd/about_gh/img/04_title.gif); }
+
+#next-category a {
+	width:219px;
+	background-image:url(/aghd/about_gh/img/btn_nextcategory.jpg);
+}

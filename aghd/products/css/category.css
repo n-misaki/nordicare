@@ -1,0 +1,261 @@
+@charset "utf-8"; /*CSSDocument*/
+
+
+
+/*LocalMenu
+******************************************/
+#lmn01 a { background-image:url(/aghd/products/img/lmn01.jpg); }
+#lmn02 a { background-image:url(/aghd/products/img/lmn02.jpg); }
+#lmn03 a { background-image:url(/aghd/products/img/lmn03.jpg); }
+#lmn04 a { background-image:url(/aghd/products/img/lmn04.jpg); }
+#lmn05 a { background-image:url(/aghd/products/img/lmn05.jpg); }
+
+
+
+/*Layout
+******************************************/
+#page h1 { margin-bottom:20px; }
+#page h1#ttl-nf { background-image:url(/aghd/products/img/nf_title.gif); }
+#page h1#ttl-pm { background-image:url(/aghd/products/img/pm_title.gif); }
+#page h1#ttl-np { background-image:url(/aghd/products/img/np_title.gif); }
+#page h1#ttl-npm { background-image:url(/aghd/products/img/npm_title.gif); }
+#page h1#ttl-nfp { background-image:url(/aghd/products/img/nfp_title.gif); }
+
+#subarea .sublinks .casestudy { margin-bottom:0px; }
+/*#subarea .sublinks .casestudy a { margin-bottom:0px; }*/
+.bg-gry { background-color:#eeeeee; }
+
+.steptitle {
+	width:100%;
+	height:75px;
+	font-size:0;
+	background-repeat:no-repeat;
+	background-position:center left;
+}
+.steptitle h3 { display:none; }
+
+.img-height {
+	width:1px;
+	height:180px;
+	font-size:0;
+}
+
+.rbox .dtln {
+	width:100%;
+	height:2px;
+	background-image:url(/aghd/common/img/dtln_gry.png);
+	background-repeat:repeat-x;
+	display:block;
+	clear:both;
+}
+
+.arw {
+	height:70px;
+	font-size:0;
+	background-image:url(/aghd/common/img/arw.gif);
+	background-repeat:no-repeat;
+	background-position:center center;
+}
+
+/*********************/
+#nfp01 { background-image:url(/aghd/products/img/howto_nf01_ttl.gif); }
+#nfp01-1 { background-image:url(/aghd/products/img/howto_nfp01_1.gif); }
+#nfp01-2 { background-image:url(/aghd/products/img/howto_nfp01_2.gif); }
+#nfp01-3 { background-image:url(/aghd/products/img/howto_nfp01_3.gif); }
+#nfp01-4 { background-image:url(/aghd/products/img/howto_nfp01_4.gif); }
+
+#nfp02 { background-image:url(/aghd/products/img/howto_nf02_ttl.gif); }
+#nfp02-1 { background-image:url(/aghd/products/img/howto_nfp02_1.gif); }
+#nfp02-2 { background-image:url(/aghd/products/img/howto_nfp02_2.gif); }
+
+#nfp03 { background-image:url(/aghd/products/img/howto_nf03_ttl.gif); }
+#nfp03-1 { background-image:url(/aghd/products/img/howto_nfp03_1.gif); }
+
+#nfp04 { background-image:url(/aghd/products/img/howto_nf04_ttl.gif); }
+#nfp04-1 { background-image:url(/aghd/products/img/howto_nfp04_1.gif); }
+
+#nfp05 { background-image:url(/aghd/products/img/howto_nf05_ttl.gif); }
+#nfp05-1 { background-image:url(/aghd/products/img/howto_nfp05_1.gif); }
+#nfp05-2 { background-image:url(/aghd/products/img/howto_nfp05_2.gif); }
+
+/*********************/
+#nf01 { background-image:url(/aghd/products/img/howto_nf01_ttl.gif); }
+#nf01-1 { background-image:url(/aghd/products/img/howto_pm01_1.gif); }
+#nf01-2 { background-image:url(/aghd/products/img/howto_nf01_1.gif); }
+#nf01-3 { background-image:url(/aghd/products/img/howto_nf01_2.gif); }
+#nf01-4 { background-image:url(/aghd/products/img/howto_nf01_3.gif); }
+
+#nf02 { background-image:url(/aghd/products/img/howto_nf02_ttl.gif); }
+#nf02-1 { background-image:url(/aghd/products/img/howto_nf02_1.gif); }
+#nf02-2 { background-image:url(/aghd/products/img/howto_nf02_2.gif); }
+
+#nf03 { background-image:url(/aghd/products/img/howto_nf03_ttl.gif); }
+#nf03-1 { background-image:url(/aghd/products/img/howto_nf03_1.gif); }
+
+#nf04 { background-image:url(/aghd/products/img/howto_nf04_ttl.gif); }
+#nf04-1 { background-image:url(/aghd/products/img/howto_nf04_1.gif); }
+
+#nf05 { background-image:url(/aghd/products/img/howto_nf05_ttl.gif); }
+#nf05-1 { background-image:url(/aghd/products/img/howto_nf05_1.gif); }
+#nf05-2 { background-image:url(/aghd/products/img/howto_nf05_2.gif); }
+
+/*********************/
+#pm01 { background-image:url(/aghd/products/img/howto_pm01_ttl.gif); }
+#pm01-1 { background-image:url(/aghd/products/img/howto_pm01_1.gif); }
+#pm01-2 { background-image:url(/aghd/products/img/howto_pm01_2.gif); }
+#pm01-3 { background-image:url(/aghd/products/img/howto_pm01_3.gif); }
+#pm01-4 { background-image:url(/aghd/products/img/howto_pm01_4.gif); }
+#pm01-5 { background-image:url(/aghd/products/img/howto_pm01_5.gif); }
+#pm01-6 { background-image:url(/aghd/products/img/howto_pm01_6.gif); }
+
+#pm02 { background-image:url(/aghd/products/img/howto_pm02_ttl.gif); }
+#pm02-1 { background-image:url(/aghd/products/img/howto_pm02_1.gif); }
+
+#pm03 { background-image:url(/aghd/products/img/howto_pm03_ttl.gif); }
+#pm03-1 { background-image:url(/aghd/products/img/howto_pm03_1.gif); }
+
+#pm04 { background-image:url(/aghd/products/img/howto_pm04_ttl.gif); }
+#pm04-1 { background-image:url(/aghd/products/img/howto_pm04_1.gif); }
+
+#pm05 { background-image:url(/aghd/products/img/howto_pm05_ttl.gif); }
+#pm05-1 { background-image:url(/aghd/products/img/howto_pm05_1.gif); }
+#pm05-2 { background-image:url(/aghd/products/img/howto_pm05_2.gif); }
+#pm05-3 { background-image:url(/aghd/products/img/howto_pm05_3.gif); }
+#pm05-4 { background-image:url(/aghd/products/img/howto_pm05_4.gif); }
+
+#pm06 { background-image:url(/aghd/products/img/howto_pm06_ttl.gif); }
+#pm06-1 { background-image:url(/aghd/products/img/howto_pm06_1.gif); }
+
+/*********************/
+#np01 { background-image:url(/aghd/products/img/howto_np01_ttl.gif); }
+#np01-1 { background-image:url(/aghd/products/img/howto_np01_1.gif); }
+#np01-2 { background-image:url(/aghd/products/img/howto_np01_2.gif); }
+#np01-3 { background-image:url(/aghd/products/img/howto_np01_3.gif); }
+#np01-4 { background-image:url(/aghd/products/img/howto_np01_4.gif); }
+#np01-5 { background-image:url(/aghd/products/img/howto_np01_5.gif); }
+
+#np02 { background-image:url(/aghd/products/img/howto_np02_ttl.gif); }
+#np02-1 { background-image:url(/aghd/products/img/howto_np02_1.gif); }
+
+#np03 { background-image:url(/aghd/products/img/howto_np03_ttl.gif); }
+#np03-1 { background-image:url(/aghd/products/img/howto_np03_1.gif); }
+#np03-2 { background-image:url(/aghd/products/img/howto_np03_2.gif); }
+
+#np04 { background-image:url(/aghd/products/img/howto_np04_ttl.gif); }
+#np04-1 { background-image:url(/aghd/products/img/howto_np04_1.gif); }
+#np04-2 { background-image:url(/aghd/products/img/howto_np04_2.gif); }
+
+#np05 { background-image:url(/aghd/products/img/howto_np05_ttl.gif); }
+#np05-1 { background-image:url(/aghd/products/img/howto_np05_1.gif); }
+
+/*********************/
+#npm01 { background-image:url(/aghd/products/img/howto_npm01_ttl.gif); }
+#npm01-1 { background-image:url(/aghd/products/img/howto_npm01_1.gif); }
+#npm01-2 { background-image:url(/aghd/products/img/howto_npm01_2.gif); }
+
+#npm02 { background-image:url(/aghd/products/img/howto_npm02_ttl.gif); }
+#npm02-1 { background-image:url(/aghd/products/img/howto_npm02_1.gif); }
+#npm02-2 { background-image:url(/aghd/products/img/howto_npm02_2.gif); }
+#npm02-3 { background-image:url(/aghd/products/img/howto_npm02_3.gif); }
+#npm02-4 { background-image:url(/aghd/products/img/howto_npm02_4.gif); }
+#npm02-5 { background-image:url(/aghd/products/img/howto_npm02_5.gif); }
+#npm02-6 { background-image:url(/aghd/products/img/howto_npm02_6.gif); }
+
+#npm03 { background-image:url(/aghd/products/img/howto_npm03_ttl.gif); }
+#npm03-1 { background-image:url(/aghd/products/img/howto_npm03_1.gif); }
+#npm03-2 { background-image:url(/aghd/products/img/howto_npm03_2.gif); }
+#npm03-3 { background-image:url(/aghd/products/img/howto_npm03_3.gif); }
+#npm03-4 { background-image:url(/aghd/products/img/howto_npm03_4.gif); }
+#npm03-5 { background-image:url(/aghd/products/img/howto_npm03_5.gif); }
+#npm03-6 { background-image:url(/aghd/products/img/howto_npm03_6.gif); }
+#npm03-7 { background-image:url(/aghd/products/img/howto_npm03_7.gif); }
+
+#npm04 { background-image:url(/aghd/products/img/howto_npm04_ttl.gif); }
+#npm04-1 { background-image:url(/aghd/products/img/howto_npm04_1.gif); }
+
+
+
+/*Index
+******************************************/
+h1#idx-title {
+	margin:35px auto 15px auto;
+	width:456px;
+	height:30px;
+	background-image:url(/aghd/products/img/idx_title.gif);
+	background-repeat:no-repeat;
+	background-position:top center;
+	display:block;
+}
+h1#idx-title span { display:none; }
+
+
+#idx-menu {
+	margin:15px auto 0 auto;
+	padding-left:1px;
+	width:221px;
+	height:100px;
+	font-size:0;
+	background-repeat:no-repeat;
+	background-position:top center;
+}
+/*---
+#idx-menu li a {
+	margin:20px;
+	width:400px;
+	height:230px;
+	float:left;
+}
+#idx-menu a span { display:none; }
+
+#idxmn01 a:hover { background-image:url(/aghd/products/img/idx_mn_01.jpg); }
+#idxmn02 a:hover { background-image:url(/aghd/products/img/idx_mn_02.jpg); }
+#idxmn03 a:hover { background-image:url(/aghd/products/img/idx_mn_03.jpg); }
+#idxmn04 a:hover { background-image:url(/aghd/products/img/idx_mn_04.jpg); }
+--- */
+
+/*t-menu*/
+a, *:link, *:visited, *:hover, *:active{ outline-style:none; outline-width:0px; -moz-outline:none; outline:none; }
+a img{ border:0px; }
+.clrdisp{ width:0px; height:0px; font-size:0px; line-height:0px; overflow:hidden; display:none; }
+
+.prd-menu{
+	margin:0px auto;
+	padding:0px;
+	list-style:none;
+	border:0px;
+	line-height:0px;
+	display:block;
+	font-size:0;
+}
+.prd-menu li{ 
+	float:left;
+	margin:0px;
+	padding:0px;
+	border:0px;
+	line-height:0px;
+}
+.prd-menu li.center{ 
+	padding:10px 0px 0px 220px;
+}
+.prd-menu li a{ 
+	width:420px;
+	height:250px;
+	margin:0px;
+	padding:0px;
+	border:0px;
+	line-height:0px;
+	display:block;
+	cursor:pointer;
+}
+
+
+#top-menu01{ background:url(/aghd/products/img/menu_t01.jpg) no-repeat; }
+#top-menu02{ background:url(/aghd/products/img/menu_t02.jpg) no-repeat; }
+#top-menu03{ background:url(/aghd/products/img/menu_t03.jpg) no-repeat; }
+#top-menu04{ background:url(/aghd/products/img/menu_t04.jpg) no-repeat; }
+#top-menu05{ background:url(/aghd/products/img/menu_t05.jpg) no-repeat; width:400px; }
+
+#page-nosubarea .prd-menu li a:hover{ background-position: 0px -250px; }
+
+
+

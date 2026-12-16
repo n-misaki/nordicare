@@ -1,0 +1,20 @@
+@charset "utf-8"; /*CSSDocument*/
+
+
+
+/*Layout
+******************************************/
+#page h1#ttl-idx { background-image:url(/aghd/casestudy/img/idx_title.gif); }
+#l-menu { padding-bottom:0px; }
+#subarea .sublinks .products a { margin-bottom:0px; }
+
+#page h1#ttl-idx1 { background-image:url(/aghd/casestudy/img/idx_title1.gif); }
+#page h1#ttl-idx2 { background-image:url(/aghd/casestudy/img/idx_title2.gif); }
+#page h1#ttl-idx3 { background-image:url(/aghd/casestudy/img/idx_title3.gif); }
+#page h1#ttl-idx4 { background-image:url(/aghd/casestudy/img/idx_title4.gif); }
+#page h1#ttl-idx5 { background-image:url(/aghd/casestudy/img/idx_title5.gif); }
+#page h1#ttl-idx6 { background-image:url(/aghd/casestudy/img/idx_title6.gif); }
+#page h1#ttl-idx7 { background-image:url(/aghd/casestudy/img/idx_title7.gif); }
+#page h1#ttl-idx8 { background-image:url(/aghd/casestudy/img/idx_title8.gif); }
+#page h1#ttl-idx9 { background-image:url(/aghd/casestudy/img/idx_title9.gif); }
+#page h1#ttl-idx10 { background-image:url(/aghd/casestudy/img/idx_title10.gif); }

@@ -1,0 +1,36 @@
+@charset "utf-8"; /*CSSDocument*/
+
+
+
+/*LocalMenu
+******************************************/
+#lmn01 a { background-image:url(/aghd/treatment/img/lmn01.jpg); }
+#lmn02 a { background-image:url(/aghd/treatment/img/lmn02.jpg); }
+#lmn03 a { background-image:url(/aghd/treatment/img/lmn03.jpg); }
+#lmn04 a { background-image:url(/aghd/treatment/img/lmn04.jpg); }
+#lmn05 a { background-image:url(/aghd/treatment/img/lmn05.jpg); }
+
+
+
+/*Layout
+******************************************/
+#page h1#ttl-idx { background-image:url(/aghd/treatment/img/idx_title.gif); }
+#page h1#ttl-02-1 { background-image:url(/aghd/treatment/img/02_title1.gif); }
+#page h2#ttl-02-2 { background-image:url(/aghd/treatment/img/02_title2.gif); }
+#page h1#ttl-03 { background-image:url(/aghd/treatment/img/03_title.gif); }
+#page h1#ttl-04 { background-image:url(/aghd/treatment/img/04_title.gif); }
+#page h1#ttl-05 { background-image:url(/aghd/treatment/img/05_title.gif); }
+
+#page h2#ttl-02-2 {
+	margin:10px 10px 20px 0;
+	width:568px;
+	height:30px;
+	background-repeat:no-repeat;
+	background-position:left center;
+	display:block;
+}
+
+#next-category a {
+	width:360px;
+	background-image:url(/aghd/treatment/img/btn_nextcategory.jpg);
+}

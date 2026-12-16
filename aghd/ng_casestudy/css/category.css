@@ -1,0 +1,9 @@
+@charset "utf-8"; /*CSSDocument*/
+
+
+
+/*Layout
+******************************************/
+#page h1#ttl-idx { background-image:url(/aghd/casestudy/img/idx_title.gif); }
+#l-menu { padding-bottom:0px; }
+#subarea .sublinks .products a { margin-bottom:0px; }

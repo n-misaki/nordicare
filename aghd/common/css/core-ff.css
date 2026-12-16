@@ -1,0 +1,111 @@
+@charset "utf-8"; /*CSSDocument*/
+/*m.matsuno：2009.05.08 update*/
+
+
+
+/*LayoutGrid
+******************************************/
+body.grid { background-position:top center; }
+
+
+
+/*Text
+******************************************/
+h1 {
+	margin:-4px 0px -4px 0px;
+	font-family:"Hiragino Kaku Gothic","MS P Gothic","ＭＳ Ｐゴシック",sans-serif;
+	font-size:16px;
+	line-height:20px;
+}
+
+.lrg {
+	margin:-4px 0px -4px 0px;
+	font-family:"Hiragino Kaku Gothic","MS P Gothic","ＭＳ Ｐゴシック",sans-serif;
+	font-size:14px;
+	line-height:20px;
+}
+
+h2, h3, .regb,
+p, .reg {
+	margin:-4px 0px -4px 0px;
+	font-family:"Hiragino Kaku Gothic","MS P Gothic","ＭＳ Ｐゴシック",sans-serif;
+	font-size:12px;
+	line-height:20px;
+}
+
+h5, .smlb,
+h6, .sml {
+	margin:-2px 0px -3px 0px;
+	font-family:"Hiragino Kaku Gothic","MS P Gothic","ＭＳ Ｐゴシック",sans-serif;
+	font-size:10px;
+	line-height:15px;
+}
+
+/********************/
+ol li,
+ul.disc li {
+	margin-left:2.4em;
+	padding-top:0.4em;
+}
+
+/********************/
+.ind-ast {
+	padding-left:0.5em !important;
+	text-indent:-0.5em;
+}
+.ind-ast-dot1 {
+	padding-left:1.5em !important;
+	text-indent:-1.5em;
+}
+.ind-ast-dot2 {
+	padding-left:2em !important;
+	text-indent:-2em;
+}
+
+.ind-kome, .ind-maru {
+	padding-left:1em !important;
+	text-indent:-1em;
+}
+.ind-kome-dot1 {
+	padding-left:2em !important;
+	text-indent:-2em;
+}
+.ind-kome-dot2 {
+	padding-left:2.5em !important;
+	text-indent:-2.5em;
+}
+
+.ind-prth1 {
+	padding-left:1.5em !important;
+	text-indent:-1.5em;
+}
+.ind-prth2 {
+	padding-left:2em !important;
+	text-indent:-2em;
+}
+
+.ind-num-dot1 {
+	padding-left:1.3em !important;
+	text-indent:-1.3em;
+}
+
+.ind-input {
+	padding-left:1.3em !important;
+	text-indent:-1.3em;
+}
+
+
+
+/*Table
+******************************************/
+caption { padding:1px 0px 4px 0px; }
+
+
+
+/*Form
+******************************************/
+input, select, textarea {
+	font-size:12px;
+	vertical-align:middle;
+}
+textarea { line-height:19px; }

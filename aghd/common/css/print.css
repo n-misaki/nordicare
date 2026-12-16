@@ -1,0 +1,11 @@
+@charset "utf-8"; /*CSSDocument*/
+/*m.matsuno：2009.04.24 update*/
+.casestudy_on {
+	margin-right:1px;
+	width:219px;
+	height:40px;
+	background-image:url(/aghd/img/idx_btn_casestudy.png);
+	display:block;
+	float:left;
+}
+.link02 a { background-image:url(/aghd/img/idx_btn_products.png); margin-left:1px; }

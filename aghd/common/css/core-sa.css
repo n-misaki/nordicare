@@ -1,0 +1,106 @@
+@charset "utf-8"; /*CSSDocument*/
+/*m.matsuno：2009.05.08 update*/
+
+
+
+/*Text
+******************************************/
+h1 {
+	margin:-3px 0 -4px 0;
+	font-family:"Hiragino Kaku Gothic","Lucida Grande",sans-serif;
+	font-size:16px;
+	line-height:20px;
+}
+
+.lrg {
+	margin:-3px 0 -4px 0;
+	font-family:"Hiragino Kaku Gothic","Lucida Grande",sans-serif;
+	font-size:14px;
+	line-height:20px;
+}
+
+h2, h3, .regb,
+p, .reg {
+	margin:-3px 0 -4px 0;
+	font-family:"Hiragino Kaku Gothic","Lucida Grande",sans-serif;
+	font-size:12px;
+	line-height:20px;
+}
+
+h5, .smlb,
+h6, .sml {
+	margin:-2px 0 -3px 0;
+	font-family:"Hiragino Kaku Gothic","Lucida Grande",sans-serif;
+	font-size:10px;
+	line-height:15px;
+}
+
+/********************/
+ol li,
+ul.disc li {
+	margin-left:2.5em;
+	padding-top:0.45em;
+}
+
+/********************/
+.ind-ast {
+	padding-left:0.45em !important;
+	text-indent:-0.45em;
+}
+.ind-ast-dot1 {
+	padding-left:1.8em !important;
+	text-indent:-1.8em;
+}
+.ind-ast-dot2 {
+	padding-left:2.4em !important;
+	text-indent:-2.4em;
+}
+
+.ind-kome, .ind-maru {
+	padding-left:0.8em !important;
+	text-indent:-0.8em;
+}
+.ind-kome-dot1 {
+	padding-left:2.1em !important;
+	text-indent:-2.1em;
+}
+.ind-kome-dot2 {
+	padding-left:2.7em !important;
+	text-indent:-2.7em;
+}
+
+.ind-prth1 {
+	padding-left:1.6em !important;
+	text-indent:-1.6em;
+}
+.ind-prth2 {
+	padding-left:2.3em !important;
+	text-indent:-2.3em;
+}
+
+.ind-num-dot1 {
+	padding-left:1.3em !important;
+	text-indent:-1.3em;
+}
+
+.ind-input {
+	padding-left:1.2em !important;
+	text-indent:-1.2em;
+}
+
+
+
+/*Table
+******************************************/
+caption {
+	margin:-2px 0 0 0;
+	padding:0 0 4px 0;
+}
+
+
+
+/*Form
+******************************************/
+input, select, textarea {
+	font-size:12px;
+}

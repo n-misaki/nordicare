@@ -1,0 +1,340 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja" xml:lang="ja">
+
+<head>
+
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<meta http-equiv="content-type" content="text/javascript" />
+<meta http-equiv="content-type" content="text/css" />
+<meta http-equiv="imagetoolbar" content="no" />
+<meta name="robots" content="index,follow" />
+
+<meta name="dc.title" content="Nordicare AGHD" />
+<meta name="description" content="Nordicare AGHDは、ノボ ノルディスク ファーマ株式会社が運営する、成人成長ホルモン分泌不全症でお悩みの方のためのウェブサイトです。" />
+<meta name="author" content="AXIS inc. m.matsuno" />
+<meta name="copyright" content="copyright 2009 AXIS inc. m.matsuno, All rights reserved." />
+<meta name="keywords" content="Nordicare,AGHD,Novo Nordisk,ノルディケア,ノボ ノルディスク ファーマ,ノルディトロピン" />
+<link rel="start" href="http://www.nordicare.jp/aghd/" title="Nordicare AGHD" />
+<link rel="home" href="http://www.nordicare.jp/aghd/" title="Nordicare AGHD" />
+<link rel="shortcut icon" href="/aghd/favicon.ico" />
+
+<title>read me | core css | Nordicare AGHD</title>
+
+<script type="text/javascript" src="/aghd/common/js/javascripts.js"></script>
+<script type="text/javascript" src="/aghd/common/js/distribution.js"></script>
+<link rel="stylesheet" type="text/css" media="print" href="/aghd/common/css/print.css" />
+
+</head>
+
+<body class="grid">
+<div id="site">
+
+
+
+<div id="header" class="spc20">
+<div class="cn-g3p"><h1>Nordicare AGHD / Core CSS</h1></div>
+<div class="cn-g3p al-right"><p>read me</p></div>
+<div class="cboth"></div>
+</div>
+
+
+
+<div id="contents">
+
+
+<div class="spc20 ln-top2">
+<hr noshade size="2" class="hidden" />
+<div class="cn-g1p"><h3>ファイル構成</h3></div>
+<div class="cn-g3p">
+<p>/aghd/common/js/<a href="/aghd/common/js/distribution.js" target="_blank" title="distribution.js">distribution.js</a>によって、各ブラウザ共通の<a href="core.css" target="_blank" title="core.css">core.css</a>に加え、Win IE観覧時は<a href="core-ie.css" target="_blank" title="core-ie.css">core-ie.css</a>、Mac Safari観覧時は<a href="core-sa.css" target="_blank" title="core-sa.css">core-sa.css</a>、Win&Mac Firefox観覧時は<a href="core-ff.css" target="_blank" title="core-ff.css">core-ff.css</a>がそれぞれ振り分けられます。尚、カテゴリ特有のスタイルや、ページ独自で必要となるスタイルは、その都度cssファイルをつくり、任意の場所のcssフォルダ内にて管理します。</p>
+</div>
+<div class="cn-g2p">
+<p class="sml">distribution.js(読込順＝2)は、同階層にある<a href="/aghd/common/js/javascripts.js" target="_blank" title="javascripts.js">javascripts.js</a>(読込順＝1)で判定されたブラウザの情報をもとに動作します。</p>
+</div>
+<div class="cboth"></div>
+</div>
+
+
+<div class="spc20 ln-top2">
+<hr noshade size="1" class="hidden" />
+
+<div class="cn-g1p"><h3>グリッド</h3></div>
+<div class="cn-g3p">
+<p>ページ全体は6のグリッドで区切られており、&lt;div&gt;等のブロック要素にクラス「cn-g1〜6」を指定する事で、指定グリッド分のエリアを左端からフロートさせていくことができます。"cn"はコンテンツ、"g1〜6"はグリッド数をそれぞれ意味しています。また、末尾に"p"を付ける事で、左右に10pxのパディングを設ける事ができます。</p>
+</div>
+<div class="cn-g2p">
+<p class="sml">&lt;body&gt;にクラス「grid」を指定すると、実際のグリッドを確認する事ができます。</p>
+<div class="spc-top10">
+<p class="sml">末尾に"p"を付けたdivの入れ子は、幅の計算が合わなくなりますので、注意が必要です。</p>
+</div>
+</div>
+<div class="cboth"></div>
+
+<div class="cn-g6 spc-top15">
+<div class="cn-g2p bg-gry1"><p class="sml">cn-g2p</p></div>
+<div class="cn-g1 bg-gry2"><p class="sml">cn-g1</p></div>
+<div class="cn-g3p bg-gry1"><p class="sml">cn-g3p</p></div>
+</div>
+<div class="cboth"></div>
+
+<div class="cn-g6 spc-top5">
+<div class="cn-g6 bg-gry2 al-center"><p class="sml">cn-g6</p></div>
+</div>
+<div class="cboth"></div>
+
+</div>
+
+
+<div class="spc20 ln-top2">
+<hr noshade size="1" class="hidden" />
+
+<div class="cn-g1p"><h3>アキと罫線</h3></div>
+<div class="cn-g3p">
+<p>&lt;div&gt;等のブロック要素にクラス「spc0〜30(5刻み)」を指定する事で上下に、「spc-top0〜30」で上部のみに、「spc-btm0〜30」で下部のみに、5刻みでそれぞれパディングを設ける事ができます。<br />また、同時に「ln-top0〜2」を指定する事で上部に、「ln-btm0〜2」を指定する事で下部に、それぞれ3段階(0＝白色/1＝薄灰色/2＝灰色)の罫線を与える事ができます。</p>
+</div>
+<div class="cn-g2p">
+<p class="sml">文字要素への直接指定は、行間が作用し、指定よりアキが広くなってしまいますので、注意が必要です。</p>
+</div>
+<div class="cboth"></div>
+
+<div class="spc-top20">
+<div class="fl-left"><div class="cn-g2p spc-top15 ln-top0"><p class="sml tx-gry">↑ spc-top15 ln-top0</p></div></div>
+<div class="fl-left"><div class="cn-g2p spc-top15 ln-top1"><p class="sml">↑ spc-top15 ln-top1</p></div></div>
+<div class="fl-left"><div class="cn-g2p spc-top15 ln-top2"><p class="sml">↑ spc-top15 ln-top2</p></div></div>
+</div>
+<div class="cboth"></div>
+
+<div class="spc-top20">
+<div class="fl-left"><div class="cn-g2p spc-btm15 ln-btm0"><p class="sml tx-gry">↓ spc-btm15 ln-btm0</p></div></div>
+<div class="fl-left"><div class="cn-g2p spc-btm15 ln-btm1"><p class="sml">↓ spc-btm15 ln-btm1</p></div></div>
+<div class="fl-left"><div class="cn-g2p spc-btm15 ln-btm2"><p class="sml">↓ spc-btm15 ln-btm2</p></div></div>
+</div>
+<div class="cboth"></div>
+
+</div>
+
+
+<div class="spc20 ln-top2">
+<hr noshade size="1" class="hidden" />
+<div class="cn-g1p"><h3>文字要素</h3></div>
+<ul class="fl-right">
+<li class="cn-g2p"><p class="regb">「regb」<br />見出以外の太文字に使用します。見出には&lt;h3&gt;タグを、部分的に強調する場合は&lt;strong&gt;タグを使用します。</p></li>
+<li class="cn-g3p"><p class="reg">「reg、&lt;p&gt;(無指定)」<br />主に本文に使用します。通常は&lt;p&gt;タグを使用し、クラスを指定する必要はありません。</p></li>
+<div class="cboth spc-top15"></div>
+<li class="cn-g2p"><p class="smlb">「smlb」<br />キャプション見出以外の太文字に使用します。キャプション見出には&lt;h5&gt;タグを、部分的に強調する場合は&lt;strong&gt;タグを使用します。</p></li>
+<li class="cn-g3p"><p class="sml">「sml」<br />主にキャプションに使用します。Windowsではシステムフォントの関係で小さめに表示されてしまうため、やや読み辛い場合があります。</p></li>
+</ul>
+<div class="cboth"></div>
+</div>
+
+
+<div class="spc20 ln-top1">
+<hr noshade size="1" class="hidden" />
+<div class="cn-g1p al-right"><h5>インデント：</h5></div>
+<ul class="cn-g1p">
+<li><p class="ind-ast">*アスタリスク(半角)分インデントするには、クラスの一番最後に「ind-ast」を指定します。</p></li>
+<li class="spc-top15"><p class="sml ind-ast-dot1">*0. アスタリスクとドット付数字(＋半角アキ)の1桁分インデントするには、クラスの一番最後に「ind-ast-dot1」を指定します。</p></li>
+<li class="spc-top15"><p class="sml ind-ast-dot2">*00. アスタリスクとドット付数字(＋半角アキ)の2桁分インデントするには、クラスの一番最後に「ind-ast-dot2」を指定します。</p></li>
+</ul>
+<ul class="cn-g1p">
+<li><p class="ind-kome">※コメ印(全角)分インデントするには、クラスの一番最後に「ind-kome」を指定します。</p></li>
+<li class="spc-top15"><p class="sml ind-kome-dot1">※0. コメ印とドット付数字(＋半角アキ)の1桁分インデントするには、クラスの一番最後に「ind-kome-dot1」を指定します。</p></li>
+<li class="spc-top15"><p class="sml ind-kome-dot2">※00. コメ印とドット付数字(＋半角アキ)の2桁分インデントするには、クラスの一番最後に「ind-kome-dot2」を指定します。</p></li>
+</ul>
+<ul class="cn-g1p">
+<li><p class="sml ind-prth1">(0) 半角括弧付数字(＋半角アキ)の1桁分インデントするには、クラスの一番最後に「ind-prth1」を指定します。</p></li>
+<li class="spc-top15"><p class="sml ind-prth2">(00) 半角括弧付数字(＋半角アキ)の2桁分インデントするには、クラスの一番最後に「ind-prth2」を指定します。</p></li>
+</ul>
+<div class="cn-g2p">
+<p class="sml">Firefoxに関しては、Windowsを優先して調整してますので、Macにおいてインデントに若干ズレが生じます。また、リストスタイルで表現できるものに関しては、リストで対応して下さい。</p>
+</div>
+<div class="cboth"></div>
+</div>
+
+
+<div class="spc20 ln-top1">
+<hr noshade size="1" class="hidden" />
+<div class="cn-g1p al-right"><h5>リスト：</h5></div>
+<div class="cn-g2p">
+<ul class="reg">
+ul class="<span class="tx-gry">reg</span>"
+<li>リストに関するクラスは「無指定」。</li>
+<li>文字に関するクラスとして、ここでは"reg"を指定しています。</li>
+<li>通常のテキストと同じ見え方をします。ブラウザでスタイルシートを読み込まない設定をすると、この文章がリストとして解釈されている事がわかります。</li>
+</ul>
+</div>
+<div class="cn-g2p">
+<ul class="disc reg">
+ul class="disc <span class="tx-gry">reg</span>"
+<li>「disc」を指定すると、黒丸が付きます。</li>
+<li>文字に関するクラスとして、ここでは"reg"を指定しています。</li>
+<li>この指定した場合、&lt;li&gt;上部のアキが5px増しになりますので、レイアウト時にはその分を差し引いて計算してください。</li>
+</ul>
+</div>
+<div class="cn-g1p">
+<ol start="8" class="sml">
+ol <span class="tx-gry">start="8"</span> class="<span class="tx-gry">sml</span>"
+<li>リストに関するクラスは「無指定」。</li>
+<li>文字に関するクラスとして、ここでは"sml"を指定しています。</li>
+<li>この指定した場合、&lt;li&gt;上部のアキが5px増しになりますので、レイアウト時にはその分を差し引いて計算してください。</li>
+</ol>
+</div>
+<div class="cboth"></div>
+</div>
+
+
+<div class="spc20 ln-top2">
+<hr noshade size="1" class="hidden" />
+<div class="cn-g1p"><h3>テーブル</h3></div>
+<div class="cn-g3p">
+<table cellspacing="0" cellpadding="0" border="0">
+<caption><p class="smlb"><nobr>サンプル (テキストクラス"sml"で展開する事を前提に設定されています)</nobr></p></caption>
+<tr>
+<th><p class="smlb tx-wht">&ensp;</p></th>
+<th><p class="smlb tx-wht">列</p></th>
+<th><p class="smlb tx-wht">列</p></th>
+</tr>
+<tr>
+<td rowspan="2" class="bg-gry3"><p class="sml tx-wht">行 ("bg-gry3")</p></td>
+<td colspan="2" class="al-center"><p class="sml">内容 ("al-center")</p></td>
+</tr>
+<tr>
+<td><p class="sml tx-gry">内容</p></td>
+<td rowspan="2" class="al-top"><p class="sml">内容 ("al-top")</p></td>
+</tr>
+<tr>
+<td class="bg-gry2"><p class="sml">行 ("bg-gry2")</p></td>
+<td class="al-right"><p class="sml">内容 ("al-right")</p></td>
+</tr>
+<tr>
+<td><p class="sml">行 (無指定/"bg-gry""bg-gry1"相当)</p></td>
+<td><p class="sml tx-gry">内容</p></td>
+<td class="bg-attention"><p class="sml tx-attention">内容 ("bg-attention")</p></td>
+</tr>
+<tr>
+<td><p class="sml tx-gry">行</p></td>
+<td><p class="sml tx-gry">内容</p></td>
+<td><p class="sml tx-gry">内容</p></td>
+</tr>
+</table>
+</div>
+<div class="cn-g2p">
+<ul class="sml">
+テーブルに限らず、クラスに以下を指定する事で、地色や文字色、行揃え等を変えられます。
+<li class="spc-top5">地色＝bg-gry、bg-gry1〜3(グレー地)、bg-attention(エラー色)</li>
+<li class="spc-top5">灰字＝<span class="tx-gry">tx-gry</span></li>
+<li>白地＝<span class="tx-wht">tx-wht</span> (←tx-wht)</li>
+<li>赤字＝<span class="tx-attention">tx-attention</span> (エラー色)</li>
+<li class="spc-top5">上揃＝al-top</li>
+<li>下揃＝al-bottom</li>
+<li>左揃＝al-left</li>
+<li>中揃＝al-center(横) / al-middle(縦)</li>
+<li>右揃＝al-right</li>
+</ul>
+</div>
+<div class="cboth"></div>
+</div>
+
+
+<div class="spc20 ln-top2">
+<hr noshade size="1" class="hidden" />
+<div class="cn-g1p"><h3>フォーム</h3></div>
+<form>
+<div class="cn-g2p">
+<fieldset>
+<legend class="reg">ラジオボタンとチェックボックス</legend>
+<div class="spc-top15">
+<ul class="reg ind-input">
+<li><input type="radio" class="radio" name="sample" />クラス「radio」を指定すると整います。</li>
+<li><input type="radio" class="radio" name="sample" />項目をインデントさせたい時は、テキストを含む要素に「ind-input」を指定します。</li>
+</ul>
+</div>
+<div class="spc-top15">
+<ul class="reg ind-input">
+<li><input type="checkbox" class="checkbox" name="sample" />クラス「checkbox」を指定すると整います。</li>
+<li><input type="checkbox" class="checkbox" name="sample" />項目をインデントさせたい時は、テキストを含む要素に「ind-input」を指定します。</li>
+</ul>
+</div>
+</fieldset>
+</div>
+<div class="cn-g2p">
+<fieldset>
+<legend class="reg">テキストフィールド</legend>
+<div class="spc-top15">
+<input type="text" class="w-full" name="sample" />
+</div>
+<div class="spc-top15">
+<textarea class="w-full" name="sample" rows="4">フォームに限らずクラス「w-full」を指定する事で、横幅をその要素が入っているグリッド分広げる事ができます。フォームに限らずクラス「w-full」を指定する事で、幅をその要素が入っているグリッド分広げる事ができます。尚、colsはスタイルで制御していますが、rowsは随時指定してください。</textarea>
+</div>
+</fieldset>
+</div>
+<div class="cn-g1p">
+<fieldset>
+<legend class="reg">プルダウン</legend>
+<div class="spc-top15">
+<select class="w-full" name="sample">
+<option value="sample">selectを使うときは</option>
+<option value="sample">Win IEは幅を越えた文字は表示されません。</option>
+<option value="sample">文字は表示されません。</option>
+<option value="sample">Mac Safariは幅を越えた文字分の見えない大きさを持ってしまうようです。</option>
+<option value="sample">文字分の見えない大きさを持ってしまうようです。</option>
+<option value="sample">大きさを持ってしまうようです。</option>
+<option value="sample">ようです。</option>
+</select>
+</div>
+<div class="spc-top15">
+<p class="sml">Win IEは幅を越えた文字は表示されません。<br />Mac Safariは幅を越えた文字分の見えない大きさを持ってしまうようです。</p>
+</div>
+</fieldset>
+</div>
+</form>
+<div class="cboth"></div>
+</div>
+
+
+<div class="spc20 ln-top2">
+<hr noshade size="1" class="hidden" />
+<div class="cn-g1p"><h3>その他</h3></div>
+<div class="cn-g5p">
+<ul class="reg">
+<li>クラス「cboth」もしくは「clr」を使用すると、フロートを強制解除する事ができます。</li>
+<li>クラス「hidden」を使用すると、該当部分を非表示にする事ができます。</li>
+</ul>
+<div class="spc-top10">
+<p class="sml btn-feed"><a rel="nofollow" href="http://ja.wikipedia.org/wiki/フィード" target="_blank" title="フィードとは">クラス「btn-feed」を使用すると、フィードアイコン付きのリンクを作れます。</a></p>
+</div>
+</div>
+<div class="cboth"></div>
+</div>
+
+
+<div class="spc20 ln-top2">
+<hr noshade size="1" class="hidden" />
+<div class="cn-g1p"><h3>備考</h3></div>
+<div class="cn-g5p">
+<ul class="sml">
+<li>Win IEにおける文字の拡大を実現するためにcore-ie.cssでは文字要素をemで設定しています。</li>
+<li class="tx-attention">core-ie.cssではアキに若干のズレが生じる場合があります。</li>
+<li class="tx-attention">グリッド表示がWin IEでは右へ、Win Firefoxでは左へ、それぞれ1pxズレます。</li>
+</ul>
+</div>
+<div class="cboth"></div>
+</div>
+
+
+</div>
+
+
+
+<div id="footer" class="spc20 ln-top2">
+<hr noshade size="2" class="hidden" />
+<div class="cn-g6p"><p class="sml tx-gry">2009.05.20 update</p></div>
+<div class="cn-g6p al-right"><h6 class="tx-gry">AXIS inc. m.matsuno</h6></div>
+<div class="cboth"></div>
+</div>
+
+
+
+</div>
+</body>
+</html>
